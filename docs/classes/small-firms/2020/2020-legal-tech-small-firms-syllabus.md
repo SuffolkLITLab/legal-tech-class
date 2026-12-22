@@ -13,6 +13,8 @@ Quinten Steenhuis, QSteenhuis@suffolk.edu
 Twitter: [https://twitter.com/qsteenhuis](https://twitter.com/qsteenhuis)
 Website: [https://nonprofittechy.com](https://nonprofittechy.com)
 
+[Lemma (professional practice)](https://lemmalegal.com/)
+
 ### Course Information
 
 Meetings: Mondays, 2:00-3:50 via [Zoom

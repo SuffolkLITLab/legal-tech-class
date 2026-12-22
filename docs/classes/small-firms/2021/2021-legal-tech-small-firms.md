@@ -15,6 +15,8 @@ Quinten Steenhuis, QSteenhuis@suffolk.edu
 [Twitter](https://twitter.com/qsteenhuis)
 [Website](https://nonprofittechy.com)
 
+[Lemma (professional practice)](https://lemmalegal.com/)
+
 Meeting time: 2 PM - 3:50 PM, Mondays, Fall 2021, Sargent Hall Room 305
 
 The practice of law is increasingly built around digital tools. Lawyers who
