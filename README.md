@@ -8,7 +8,7 @@ on [this Trello board](https://trello.com/b/Fz9PIm2g/project-materials).
 
 All content is released under a Creative Commons [Non-commercial Attribution/Share-alike license](https://creativecommons.org/licenses/by-nc-sa/2.0/).
 
-The website itself is a series of Markdown files presented via [Docusaurus](https://v2.docusaurus.io/). 
+The website itself is a series of Markdown files presented via [Docusaurus](https://docusaurus.io/).
 
 It now includes:
 
@@ -24,3 +24,14 @@ The goal is to also cover related systems, including:
 * QnA Markup
 * A2J Author
 * Hotdocs
+
+## Build and preview
+
+Use Node.js 24 (the same version as the GitHub Actions workflows). Docusaurus 3.10 requires Node.js 20 or later.
+
+```sh
+npm ci
+npm run build
+```
+
+Use `npm start` to preview changes during development. The production build checks for broken internal links.
