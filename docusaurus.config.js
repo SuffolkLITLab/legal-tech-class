@@ -11,7 +11,11 @@ module.exports = {
   organizationName: 'suffolklitlab', // Usually your GitHub org/user name.
   projectName: 'legal-tech-class', // Usually your repo name.
   onBrokenLinks: 'throw',
-  onBrokenMarkdownLinks: 'throw',
+  markdown: {
+    hooks: {
+      onBrokenMarkdownLinks: 'throw',
+    },
+  },
   themeConfig: {
     tableOfContents: {
       minHeadingLevel: 2,
