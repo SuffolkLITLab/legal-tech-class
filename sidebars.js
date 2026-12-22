@@ -137,6 +137,15 @@ module.exports = {
           items: [
             {
               type: 'category',
+              label: 'Spring 2027',
+              items: [
+                'classes/small-firms/2027-spring-legal-tech',
+                'classes/small-firms/2027-spring-legal-tech-assignments',
+                'classes/small-firms/2027-spring-legal-tech-rubrics',
+              ]
+            },
+            {
+              type: 'category',
               label: 'Fall 2020 (archived)',
               items: [
                 'classes/small-firms/2020/legal-tech-small-firms',
