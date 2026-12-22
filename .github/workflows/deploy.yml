@@ -10,7 +10,10 @@ on:
 jobs:
   deploy:
     name: Deploy to GitHub Pages
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    permissions:
+      contents: write # Push the generated site to gh-pages.
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
