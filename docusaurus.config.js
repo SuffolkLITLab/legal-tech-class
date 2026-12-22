@@ -13,14 +13,6 @@ module.exports = {
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'throw',
   themeConfig: {
-    announcementBar: {
-      id: 'lit_con',
-      content:
-        'Suffolk\'s annual LIT Con is on April 8th, 2024! <a target="_blank" rel="noopener noreferrer" href="https://suffolklitlab.org/litcon/">Register now!</a>',
-      backgroundColor: '#fafbfc',
-      textColor: '#091E42',
-      isCloseable: false,
-    },
     tableOfContents: {
       minHeadingLevel: 2,
       maxHeadingLevel: 5,
